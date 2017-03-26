@@ -1,4 +1,4 @@
-# HSC1917 lecture notes
+# HS1917 lecture notes
 
 ### Module 3
 
